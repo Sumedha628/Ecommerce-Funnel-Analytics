@@ -6,3 +6,4 @@ An Indian ____  e-commerce brand's marketing team is spending on customer acquis
 - Where in the journey are customers dropping off ?
 - Which type of customers are actually worth retaining ?
 - How well is the business holding on to the customers it already has ?
+This project analyzes transaction and customer behavior data to answer those questions. 
