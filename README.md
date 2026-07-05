@@ -9,7 +9,14 @@ An Indian ____  e-commerce brand's marketing team is spending on customer acquis
 This project analyzes transaction and customer behavior data to answer those questions.
 
 ## 🎯 Approach
-Funnel Analysis — Where do customers drop off before buying? → Fixes the conversion problem\
-RFM Analysis — Who are the most valuable customers? → Fixes the targeting problem\
-Cohort Analysis — Are we retaining customers over time? → Fixes the retention problem\
-Together, these three cover the full customer lifecycle — from first visit, to purchase, to whether they come back.
+**Funnel Analysis** — Where do customers drop off before buying? → Fixes the conversion problem\
+**RFM Analysis** — Who are the most valuable customers? → Fixes the targeting problem\
+**Cohort Analysis** — Are we retaining customers over time? → Fixes the retention problem\
+These three cover the full customer lifecycle — from first visit, to purchase, to whether they come back.
+
+## 📊 Dataset
+Source: [Dataset name + Kaggle link]
+Size: [X rows, Y columns]
+Fields used: customer_id, order_date, product_category, order_value, funnel stage
+
+
