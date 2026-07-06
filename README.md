@@ -14,9 +14,17 @@ This project analyzes transaction and customer behavior data to answer those que
 **Cohort Analysis** — Are we retaining customers over time? → Fixes the retention problem\
 These three cover the full customer lifecycle — from first visit, to purchase, to whether they come back.
 
+-("funnel stages simulated using industry-standard conversion rates, applied to real Indian transaction data")
+
 ## 📊 Dataset
-Source: [Dataset name + Kaggle link]
-Size: [X rows, Y columns]
-Fields used: customer_id, order_date, product_category, order_value, funnel stage
+Source: [Dataset name + Kaggle link]\
+Size: [X rows, Y columns]\
+Fields used: customer_id, order_date, product_category, order_value, funnel stage.
+
+## 🛠️ Tools
+
+SQL — data extraction, funnel/RFM/cohort logic\
+Python (Pandas) — data cleaning and preparation\
+Power BI — dashboard and visualization
 
 
