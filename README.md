@@ -1,4 +1,4 @@
-# Customer-Journey-and-Revenue-Optimization
+# Customer-Journey-Analysis
 Funnel, RFM and Cohort analysis on Indian e-commerce transaction data.
 
 ## 🧩 Business Problem
