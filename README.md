@@ -1,4 +1,4 @@
-# Customer Journey & Revenue Optimization — E-Commerce Analytics
+# Customer Journey & Revenue Optimization - E-Commerce Analytics
 
 Funnel, RFM, and Cohort analysis to find where customers drop off, who the most valuable customers are, and how well the business retains them.
 
@@ -68,6 +68,9 @@ Together, these three cover the full customer lifecycle — from first visit, to
 └── README.md
 ```
 
+## 👤 Author
+
+Sumedha · [LinkedIn](https://www.linkedin.com/in/sumedhakulkarni628/) · [GitHub](https://github.com/Sumedha628)
 
 
 
