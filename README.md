@@ -57,3 +57,17 @@ Together, these three cover the full customer lifecycle — from first visit, to
 
 🔗 [Live Power BI dashboard link — add after publishing]
 
+## 📁 Repository Structure
+
+```
+├── data/          raw and cleaned datasets (exported query results, if saved)
+├── sql/           funnel, RFM, cohort queries (with findings documented inline)
+├── notebooks/     Python cleaning & analysis (if used)
+├── dashboard/     Power BI file (.pbix)
+├── images/        dashboard screenshot
+└── README.md
+```
+
+
+
+
