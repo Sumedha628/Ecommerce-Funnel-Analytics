@@ -20,8 +20,8 @@ Together, these three cover the full customer lifecycle — from first visit, to
 - **Size**: Millions of raw events, covering 269,792 unique site visitors
 - **Time period**: November 2020 – January 2021 (3 months)
 - **Fields used**: `user_pseudo_id`, `event_name`, `event_date`, `event_timestamp`, `event_params` (nested field containing purchase value)
-- **Note**: This is real behavioral data from Google's own store, not a named Indian brand — granular, event-level funnel data isn't publicly available for any e-commerce company since it's commercially sensitive. The dataset was chosen specifically because it provides genuine, unmodified funnel events (page views, cart adds, checkouts, purchases), which let every metric in this project be calculated from real data rather than simulated.
 
+ **Note**: This dataset uses real behavioral data from the Google Merchandise Store (via GA4), not a hypothetical or simulated dataset. Granular, event-level funnel data is rarely available publicly for e-commerce brands since it's commercially sensitive — this dataset is a genuine exception, which let every metric here be calculated from real user behavior rather than synthetic data.
 ## 🛠️ Tools
 
 - **Google BigQuery** — hosting and querying the dataset (SQL, window functions, nested field extraction)
@@ -55,7 +55,6 @@ Together, these three cover the full customer lifecycle — from first visit, to
 
 *Dashboard built in Power BI, connected directly to BigQuery. Includes KPI summary cards, the purchase funnel, RFM segment breakdown by revenue and customer count, and a cohort retention heatmap.*
 
-🔗 [Live Power BI dashboard link — add after publishing]
 
 ## 📁 Repository Structure
 
