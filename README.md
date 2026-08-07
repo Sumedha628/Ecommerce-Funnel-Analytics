@@ -1,4 +1,4 @@
-# Customer Journey & Revenue Optimization - E-Commerce Analytics
+# Ecommerce Funnel Analytics — Funnel, RFM & Cohort Analysis
 
 Funnel, RFM, and Cohort analysis to find where customers drop off, who the most valuable customers are, and how well the business retains them.
 
