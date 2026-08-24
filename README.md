@@ -4,7 +4,7 @@ Funnel, RFM, and Cohort analysis to find where customers drop off, who the most 
 
 ## 🧩 Business Problem
 
-An e-commerce brand is getting customers, but a lot of them drop off before purchasing, and many who do buy never come back. This project digs into transaction data to find out where the drop-off happens, which customers are worth the most, and whether the business is actually holding on to them.
+An E-commerce brand is getting customers, but a lot of them drop off before purchasing, and many who do buy never come back. This project digs into transaction data to find out where the drop-off happens, which customers are worth the most, and whether the business is actually holding on to them.
 
 ## 🎯 Approach
 
